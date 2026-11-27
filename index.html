@@ -20,15 +20,15 @@
     <div class="header-meta"><span class="status-dot"></span> WORLD RECORD / JAVA 1.21.x</div>
   </header>
 
-  <nav class="primary-tabs" aria-label="Showcase sections">
-    <button class="primary-tab active" data-tab="factions"><span class="tab-index">01</span> Factions</button>
-    <button class="primary-tab" data-tab="jormungandr"><span class="tab-index">02</span> Jörmungandr</button>
-    <button class="primary-tab" data-tab="surtr"><span class="tab-index">03</span> Surtr</button>
+  <nav class="primary-tabs" aria-label="Showcase sections" role="tablist">
+    <button type="button" class="primary-tab active" role="tab" aria-selected="true" aria-controls="tab-factions" data-tab="factions"><span class="tab-index">01</span> Factions</button>
+    <button type="button" class="primary-tab" role="tab" aria-selected="false" aria-controls="tab-jormungandr" data-tab="jormungandr"><span class="tab-index">02</span> Jörmungandr</button>
+    <button type="button" class="primary-tab" role="tab" aria-selected="false" aria-controls="tab-surtr" data-tab="surtr"><span class="tab-index">03</span> Surtr</button>
   </nav>
 
   <main>
     <!-- FACTIONS -->
-    <section id="tab-factions" class="tab-panel active">
+    <section id="tab-factions" class="tab-panel active" role="tabpanel">
       <div class="hero hero-factions">
         <div class="hero-copy">
           <div class="kicker"><span class="kicker-line"></span> THE THREE ORDERS</div>
@@ -45,7 +45,14 @@
 
       <section class="content-section lore-section">
         <div class="section-heading"><div><div class="eyebrow">THE WORLD'S HISTORY</div><h2>The faction chronicle</h2></div><div class="section-rule"></div></div>
-        <p class="wide-prose">There are three factions in this world: the <strong>Withered</strong>, the <strong>Sol</strong>, and the <strong>Protectors</strong>. The Withered delve into the necrotic and the undead, developing powers of decay and death while drawing on the Wither's immense force. Sol holds the gift of the Sun, wielding radiant power and destructive light on a scale that rivals the heavens. The Protectors have sworn to defend the dimensions and worlds against primal forces, with power capable of stopping entire armies. Their strength is not enough alone: the world needs three heroes willing to carry these legacies into the coming conflict.</p>
+        <p class="wide-prose lore-opening">The world is entering an age in which ordinary strength is no longer enough. Ancient powers are stirring beneath the earth, beyond the borders of the End, and in the places where fire has not cooled since the beginning of time. Three factions have risen to answer that threat. They do not share the same origin, methods, or beliefs, but each has preserved a power capable of standing against the coming calamity.</p>
+        <p class="wide-prose">The <strong>Withered</strong> seek mastery over decay and the restless dead. <strong>Sol</strong> carries the gift of the Sun: a force of flame, brilliance, and overwhelming radiance. The <strong>Protectors</strong> stand watch over the dimensions, drawing upon ancient echoes and the power of the Warden and the End. Their traditions are different by design. The danger before them is too varied for a single answer.</p>
+        <div class="lore-columns">
+          <article class="lore-beat"><span>THE FIRST OATH · WITHERED</span><h3>What falls may rise again</h3><p>The Withered learned to look upon death without turning away. They studied the Wither's force and the strange persistence of the undead, shaping those powers into a disciplined tradition of necrotic magic. To them, decay is not merely an ending: it is a force that can weaken what seems invincible, drain the strength from an advancing threat, and turn the battlefield into hostile ground for anything that refuses to yield. Their path is patient and severe, built around curses, withering energy, and control over the space an enemy can safely occupy.</p></article>
+          <article class="lore-beat"><span>THE SECOND OATH · SOL</span><h3>Let the heavens answer</h3><p>Sol's followers inherit the Sun's gift and treat light as an active, living power. Their tradition begins with flame and grows toward concentrated beams, sudden bursts of heat, and destructive radiance. The Sol order does not hide its strength or disguise its purpose: when darkness gathers, it answers with brilliance powerful enough to rival the heavens. Its craft is direct, but not simple. The further a follower advances, the more carefully that power must be focused, shaped, and endured.</p></article>
+          <article class="lore-beat"><span>THE THIRD OATH · PROTECTORS</span><h3>Stand where worlds meet</h3><p>The Protectors made a vow that reaches beyond any one kingdom or dimension. They guard the boundaries between worlds against primal forces that could erase entire armies and leave no safe place to retreat. Their power is tied to the Warden's ancient echoes and the strange laws of the End: perception, resonance, and the ability to hold a line when the world itself is under pressure. Their strength is not simply defensive. It is the promise that no realm will be abandoned while it can still be protected.</p></article>
+        </div>
+        <div class="lore-conclusion"><span class="conclusion-mark">✦</span><div><strong>Three factions. Three heroes. One shared burden.</strong><p>No order can face the coming age alone. The Withered can weaken what cannot be stopped by force alone; Sol can bring the light and heat needed to break through overwhelming resistance; and the Protectors can hold the line between the worlds. Their alliance is not built on sameness, but on the knowledge that the survival of the world depends on all three answering the call.</p></div></div>
       </section>
 
       <section class="faction-grid content-section">
@@ -53,23 +60,34 @@
           <div class="faction-card-top"><span class="faction-symbol">✧</span><span class="faction-number">ORDER I</span></div>
           <h3>The Withered</h3>
           <p class="faction-subtitle">Decay · Death · The Undead</p>
-          <p>The Withered study the boundary between life and death. Their legacy is rooted in decay, withering curses, and the restless power of the undead. They turn the Wither's destructive nature into a disciplined school of necrotic magic.</p>
+          <p>The Withered study the boundary between life and death. Their legacy is rooted in decay, withering curses, and the restless power of the undead. They draw on the Wither's immense force, refining it into a disciplined art that can weaken enemies, spread necrotic pressure, and make even a crowded battlefield feel inhospitable. Their identity is control through decay rather than unrestrained destruction.</p>
           <div class="faction-traits"><span>NECROTIC</span><span>WITHER</span><span>CONTROL</span></div>
         </article>
         <article class="faction-card sol-card">
           <div class="faction-card-top"><span class="faction-symbol">☼</span><span class="faction-number">ORDER II</span></div>
           <h3>Sol</h3>
           <p class="faction-subtitle">Radiance · Flame · Solar Power</p>
-          <p>Sol carries the gift of the Sun. Its followers channel concentrated light, scorching flame, and explosive radiance. Their tradition is direct and brilliant: overwhelming force drawn from a source that never truly goes dark.</p>
+          <p>Sol carries the gift of the Sun. Its followers channel concentrated light, scorching flame, and explosive radiance, carrying that power from simple flame-casting toward increasingly intense solar manifestations. Their tradition is direct and brilliant: force focused into beams, eruptions, and bursts of heat drawn from a source that never truly goes dark.</p>
           <div class="faction-traits"><span>SOLAR</span><span>FIRE</span><span>RADIANCE</span></div>
         </article>
         <article class="faction-card protector-card">
           <div class="faction-card-top"><span class="faction-symbol">⌬</span><span class="faction-number">ORDER III</span></div>
           <h3>The Protectors</h3>
           <p class="faction-subtitle">Dimensions · Warden · The End</p>
-          <p>The Protectors vow to guard the dimensions and the worlds between them. Their power is tied to ancient echoes and dimensional forces, built to stand against primal entities and defend the places ordinary heroes cannot reach.</p>
+          <p>The Protectors vow to guard the dimensions and the worlds between them. Their power is tied to ancient echoes, the Warden's resonance, and the End's strange dimensional forces. They are trained to detect threats, disrupt hostile movement, and defend places ordinary heroes cannot reach. Their oath is broader than any single kingdom: every world connected to theirs is worth protecting.</p>
           <div class="faction-traits"><span>WARDEN</span><span>DIMENSIONAL</span><span>DEFENCE</span></div>
         </article>
+      </section>
+
+      <section class="content-section faction-relic-section">
+        <div class="section-heading"><div><div class="eyebrow">RELICS OF THE THREE ORDERS</div><h2>Marks of each faction</h2></div><div class="section-rule"></div></div>
+        <p class="section-intro">These four specialty materials connect the faction identities to their armor progression. Their original 64×64 resource-pack sprites are shown below.</p>
+        <div class="relic-grid">
+          <article class="relic-card"><div class="relic-art"><img src="assets/textures/factions/withered_soul.png" alt="Withered Soul sprite"></div><div><span class="relic-order withered">WITHERED</span><h3>Withered Soul</h3><p>A concentrated emblem of the Withered order's necrotic tradition. It is the defining specialty ingredient in the Tier I Withermancer armor pattern, carrying the faction's bond to decay and the undead.</p></div></article>
+          <article class="relic-card"><div class="relic-art"><img src="assets/textures/factions/sun_catalyst.png" alt="Sun Catalyst sprite"></div><div><span class="relic-order sol">SOL</span><h3>Sun Catalyst</h3><p>The Sol faction's solar focus: a small, bright relic that represents the gift of the Sun. It anchors the Sundew armor recipe and marks the beginning of Sol's flame-and-radiance progression.</p></div></article>
+          <article class="relic-card"><div class="relic-art"><img src="assets/textures/factions/protector_amulet.png" alt="Protector Amulet sprite"></div><div><span class="relic-order protector">PROTECTOR</span><h3>Protector Amulet</h3><p>A token of the Protectors' oath to guard the dimensions. It appears in the Champion armor recipe and represents the faction's commitment to defending the worlds connected to one another.</p></div></article>
+          <article class="relic-card"><div class="relic-art"><img src="assets/textures/factions/warden_heart.png" alt="Warden Heart sprite"></div><div><span class="relic-order protector">WARDEN RELIC</span><h3>Warden Heart</h3><p>The beating heart visible within the Warden's ribcage. In this project, every Warden defeat yields a Warden Heart, making it a guaranteed resource for the later armor progression of the factions.</p></div></article>
+        </div>
       </section>
 
       <section class="content-section">
@@ -103,34 +121,75 @@
         <div class="note-strip"><span class="note-icon">i</span><p><strong>Item properties:</strong> all items in this project are designed to be unbreakable and non-burnable. Armor set effects activate only while the complete four-piece set is worn.</p></div>
       </section>
 
+
+      <section class="content-section recipe-section">
+        <div class="section-heading"><div><div class="eyebrow">CRAFTING ARCHIVE</div><h2>Armor recipes</h2></div><div class="section-rule"></div></div>
+        <p class="section-intro">Each displayed pattern is crafted separately for the helmet, chestplate, leggings, and boots. Place the corresponding armor piece in the center slot, then surround it with the listed ingredients. Tier II recipes upgrade the matching Tier I piece; Tier III recipes upgrade the matching Tier II piece.</p>
+        <div class="recipe-tier"><div class="recipe-tier-heading"><span>TIER 01</span><h3>The Beginning of the End</h3><p>Iron armor foundations</p></div><div class="recipe-grid">
+          <article class="recipe-card"><div class="recipe-card-head"><span class="recipe-faction sol">SOL</span><h4>Sundew Armor</h4></div><p>Base: the matching iron armor piece.</p><div class="craft-grid" aria-label="Sundew armor crafting pattern"><span>Lava Bucket</span><span>Flint & Steel</span><span>Lava Bucket</span><span>—</span><span>Iron Armor</span><span>—</span><span>Blaze Rod</span><span>Sun Catalyst</span><span>Blaze Rod</span></div></article>
+          <article class="recipe-card"><div class="recipe-card-head"><span class="recipe-faction withered">WITHERED</span><h4>Withermancer Armor</h4></div><p>Base: the matching iron armor piece.</p><div class="craft-grid" aria-label="Withermancer armor crafting pattern"><span>Soul Campfire</span><span>Wither Rose</span><span>Soul Campfire</span><span>—</span><span>Iron Armor</span><span>—</span><span>Wither Skull</span><span>Withered Soul</span><span>Wither Skull</span></div></article>
+          <article class="recipe-card"><div class="recipe-card-head"><span class="recipe-faction protector">PROTECTOR</span><h4>Champion Armor</h4></div><p>Base: the matching iron armor piece. The supplied recipe names the top-center ingredient “Wither Catalyst.”</p><p class="recipe-clarifier">The source also says “Eyes of Ender to the sides of the Withered Soul”; this diagram places them beside the listed Protector Amulet.</p><div class="craft-grid" aria-label="Champion armor crafting pattern"><span>Sculk</span><span>Wither Catalyst</span><span>Sculk</span><span>—</span><span>Iron Armor</span><span>—</span><span>Eye of Ender</span><span>Protector Amulet</span><span>Eye of Ender</span></div></article>
+        </div></div>
+        <div class="recipe-tier"><div class="recipe-tier-heading"><span>TIER 02</span><h3>Divergent Paths</h3><p>Diamond ascension</p></div><div class="recipe-grid">
+          <article class="recipe-card"><div class="recipe-card-head"><span class="recipe-faction sol">SOL</span><h4>Radiant Armor</h4></div><p>Upgrade: the matching Sundew piece.</p><div class="craft-grid" aria-label="Radiant armor crafting pattern"><span>Fire Charge</span><span>Diamond Block</span><span>Fire Charge</span><span>—</span><span>Sundew Armor</span><span>—</span><span>Blaze Rod</span><span>Warden Heart</span><span>Blaze Rod</span></div></article>
+          <article class="recipe-card"><div class="recipe-card-head"><span class="recipe-faction withered">WITHERED</span><h4>Necrotic Armor</h4></div><p>Upgrade: the matching Withermancer piece.</p><div class="craft-grid" aria-label="Necrotic armor crafting pattern"><span>Wither Rose</span><span>Diamond Block</span><span>Wither Rose</span><span>—</span><span>Withermancer</span><span>—</span><span>Wither Skull</span><span>Beacon</span><span>Wither Skull</span></div></article>
+          <article class="recipe-card"><div class="recipe-card-head"><span class="recipe-faction protector">PROTECTOR</span><h4>Last Defender Armor</h4></div><p>Upgrade: the matching Champion piece.</p><p class="recipe-clarifier">The source describes the End Rods as being beside a “Beacon,” although the listed center ingredient is the Dragon Egg; the diagram places the rods beside the Dragon Egg.</p><div class="craft-grid" aria-label="Last Defender armor crafting pattern"><span>Echo Shard</span><span>Diamond Block</span><span>Echo Shard</span><span>—</span><span>Champion Armor</span><span>—</span><span>End Rod</span><span>Dragon Egg</span><span>End Rod</span></div></article>
+        </div></div>
+        <div class="recipe-tier"><div class="recipe-tier-heading"><span>TIER 03</span><h3>The Pinnacle</h3><p>Netherite mastery</p></div><div class="recipe-grid">
+          <article class="recipe-card"><div class="recipe-card-head"><span class="recipe-faction sol">SOL</span><h4>Pure Light</h4></div><p>Upgrade: the matching Radiant piece; surround it with eight Warden Hearts.</p><div class="craft-grid surround" aria-label="Pure Light armor crafting pattern"><span>Warden Heart</span><span>Warden Heart</span><span>Warden Heart</span><span>Warden Heart</span><span>Radiant Armor</span><span>Warden Heart</span><span>Warden Heart</span><span>Warden Heart</span><span>Warden Heart</span></div></article>
+          <article class="recipe-card"><div class="recipe-card-head"><span class="recipe-faction withered">WITHERED</span><h4>Wither King</h4></div><p>Upgrade: the matching Necrotic piece; surround it with eight Nether Stars.</p><div class="craft-grid surround" aria-label="Wither King armor crafting pattern"><span>Nether Star</span><span>Nether Star</span><span>Nether Star</span><span>Nether Star</span><span>Necrotic Armor</span><span>Nether Star</span><span>Nether Star</span><span>Nether Star</span><span>Nether Star</span></div></article>
+          <article class="recipe-card"><div class="recipe-card-head"><span class="recipe-faction protector">PROTECTOR</span><h4>Dimensional Guardian</h4></div><p>Upgrade: the matching Last Defender piece; surround it with eight Dragon Eggs.</p><div class="craft-grid surround" aria-label="Dimensional Guardian armor crafting pattern"><span>Dragon Egg</span><span>Dragon Egg</span><span>Dragon Egg</span><span>Dragon Egg</span><span>Last Defender</span><span>Dragon Egg</span><span>Dragon Egg</span><span>Dragon Egg</span><span>Dragon Egg</span></div></article>
+        </div></div>
+      </section>
+
       <section class="content-section">
         <div class="section-heading"><div><div class="eyebrow">WORLD RESOURCES</div><h2>Documented drop rates</h2></div><div class="section-rule"></div></div>
         <div class="data-panel">
-          <table class="data-table"><thead><tr><th>Source</th><th>Drop</th><th>Recorded chance</th><th>Notes</th></tr></thead><tbody>
-            <tr><th>Blaze</th><td>Blaze rod</td><td>~1 in 3</td><td>Baseline comparison used in the project notes</td></tr>
-            <tr><th>Wither skeleton</th><td>Wither skeleton skull</td><td>1 in 3</td><td>Set to match the stated blaze-rod rarity</td></tr>
-            <tr><th>Enderman</th><td>End crystal</td><td>1 in 7</td><td>Rare additional drop</td></tr>
-            <tr><th>Ender Dragon</th><td>Dragon egg</td><td>100% per defeat</td><td>One egg each time the dragon is defeated</td></tr>
-            <tr><th>Sculk</th><td>Echo shard</td><td>1 in 15</td><td>Chance applies to sculk drops as described in the notes</td></tr>
-            <tr><th>Warden</th><td>Warden Heart</td><td>Not specified</td><td>Heart drop is defined; the source does not state a probability</td></tr>
+          <table class="data-table"><thead><tr><th>Source</th><th>Drop</th><th>Chance</th></tr></thead><tbody>
+            <tr><th>Blaze</th><td>Blaze Rod</td><td>~1 in 3</td></tr>
+            <tr><th>Wither Skeleton</th><td>Wither Skeleton Skull</td><td>1 in 3</td></tr>
+            <tr><th>Enderman</th><td>End Crystal</td><td>1 in 7</td></tr>
+            <tr><th>Ender Dragon</th><td>Dragon Egg</td><td>100% per defeat</td></tr>
+            <tr><th>Sculk</th><td>Echo Shard</td><td>1 in 15</td></tr>
+            <tr><th>Warden</th><td>Warden Heart</td><td>100% per defeat</td></tr>
           </tbody></table>
-          <p class="fine-print">These probabilities reproduce the supplied faction design notes. “Not specified” means the source confirms a drop but gives no numerical chance.</p>
         </div>
       </section>
 
       <section class="content-section world-rules">
-        <div class="section-heading"><div><div class="eyebrow">WORLD STATE</div><h2>Boss escalation</h2></div><div class="section-rule"></div></div>
-        <div class="world-rule-grid">
-          <article><span class="rule-index">A</span><h4>Vanilla boss health</h4><p>The faction design notes set the Wither, Ender Dragon, and Warden to 500 HP.</p></article>
-          <article><span class="rule-index">B</span><h4>The dragon</h4><p>When all End crystals are destroyed, the dragon restores its crystals after one minute. At half health, it fires continuous fireballs at players every second.</p></article>
-          <article><span class="rule-index">C</span><h4>The Warden</h4><p>At half health, the Warden enters an enraged state, releases sonic booms every three seconds, and begins regenerating.</p></article>
-          <article><span class="rule-index">D</span><h4>The Wither</h4><p>The Wither receives stronger blue-skull attacks and enters a bedrock state that resists ordinary damage. In that state it advances slowly, and contact is fatal.</p></article>
+        <div class="section-heading"><div><div class="eyebrow">WORLD STATE</div><h2>Vanilla boss escalation</h2></div><div class="section-rule"></div></div>
+        <p class="section-intro">The Wither, Ender Dragon, and Warden are each raised to 500 health in this world. Their familiar vanilla appearances remain unchanged; the encounters become more dangerous through the added phases and behavior below.</p>
+        <div class="vanilla-boss-list">
+          <article class="vanilla-boss-card wither-boss-card">
+            <div class="vanilla-boss-art"><img class="vanilla-boss-sprite" src="https://minecraft.wiki/images/EntitySprite_wither.png" data-fallback="https://minecraft.fr/wp-content/uploads/2024/03/wither-minecraft.webp" alt="Vanilla Minecraft Wither sprite"><span>VANILLA ENTITY</span><a class="sprite-credit" href="https://minecraft.wiki/w/Wither" target="_blank" rel="noopener noreferrer">Reference: Wither</a></div>
+            <div class="vanilla-boss-copy"><div class="vanilla-boss-title"><div><span class="rule-index">01 · NETHER</span><h3>The Wither</h3></div><strong>500 HP</strong></div>
+              <p class="boss-intro">The Wither is empowered by the approaching end of the world. Its blue skull attacks deal increased damage, making its ranged pressure more dangerous than the ordinary encounter.</p>
+              <div class="boss-phase"><span>ENHANCED ATTACKS</span><p>Blue skulls hit harder than their standard counterparts. The faction notes do not assign a fixed damage number to this increase.</p></div>
+              <div class="boss-phase"><span>BEDROCK STATE</span><p>The Wither enters a hardened state in which ordinary damage is no longer effective. It advances slowly, and contact with it is fatal.</p></div>
+            </div>
+          </article>
+          <article class="vanilla-boss-card dragon-boss-card">
+            <div class="vanilla-boss-art"><img class="vanilla-boss-sprite" src="https://minecraft.wiki/images/EntitySprite_ender-dragon.png" data-fallback="https://i.pinimg.com/736x/a7/05/97/a705978a2faf2dd68f3ced9b8a7d7694.jpg" alt="Vanilla Minecraft Ender Dragon sprite"><span>VANILLA ENTITY</span><a class="sprite-credit" href="https://minecraft.wiki/w/Ender_Dragon" target="_blank" rel="noopener noreferrer">Reference: Ender Dragon</a></div>
+            <div class="vanilla-boss-copy"><div class="vanilla-boss-title"><div><span class="rule-index">02 · THE END</span><h3>The Ender Dragon</h3></div><strong>500 HP</strong></div>
+              <p class="boss-intro">The Dragon's damage is increased, and the End no longer stays quiet after its crystal network has been cleared. The arena itself becomes part of the extended encounter.</p>
+              <div class="boss-phase"><span>CRYSTAL REFORMATION</span><p>After every End crystal has been destroyed, the Dragon respawns its crystals one minute later.</p></div>
+              <div class="boss-phase"><span>HALF-HEALTH ENRAGE</span><p>At 50% health, the Dragon begins firing continuous fireballs at players every second.</p></div>
+            </div>
+          </article>
+          <article class="vanilla-boss-card warden-boss-card">
+            <div class="vanilla-boss-art"><img class="vanilla-boss-sprite" src="https://minecraft.wiki/images/EntitySprite_warden.png" data-fallback="https://static.wikia.nocookie.net/minecraft-mob/images/a/a5/Warden.png/revision/latest?cb=20221030011935" alt="Vanilla Minecraft Warden sprite"><span>VANILLA ENTITY</span><a class="sprite-credit" href="https://minecraft.wiki/w/Warden" target="_blank" rel="noopener noreferrer">Reference: Warden</a></div>
+            <div class="vanilla-boss-copy"><div class="vanilla-boss-title"><div><span class="rule-index">03 · DEEP DARK</span><h3>The Warden</h3></div><strong>500 HP</strong></div>
+              <p class="boss-intro">The Warden's already formidable presence grows more dangerous once its health falls. The change is an escalation rather than a separate summoned form.</p>
+              <div class="boss-phase"><span>PHASE I · BEFORE 50%</span><p>The Warden begins with its heightened 500-health encounter profile.</p></div>
+              <div class="boss-phase"><span>PHASE II · ENRAGED AT 50%</span><p>At half health, it enters an enraged state. Sonic booms fire every three seconds, and the Warden begins regenerating.</p></div>
+            </div>
+          </article>
         </div>
       </section>
     </section>
 
     <!-- JORMUNGANDR -->
-    <section id="tab-jormungandr" class="tab-panel">
+    <section id="tab-jormungandr" class="tab-panel" role="tabpanel">
       <div class="boss-hero jorm-hero">
         <div class="boss-hero-copy">
           <div class="kicker"><span class="kicker-line"></span> WORLD-EATER · BOSS DOSSIER</div>
@@ -246,7 +305,7 @@
     </section>
 
     <!-- SURTR -->
-    <section id="tab-surtr" class="tab-panel">
+    <section id="tab-surtr" class="tab-panel" role="tabpanel">
       <div class="boss-hero surtr-hero">
         <div class="boss-hero-copy">
           <div class="kicker"><span class="kicker-line"></span> LORD OF FLAME AND HELL · BOSS DOSSIER</div>
@@ -363,6 +422,10 @@
 
     <footer class="site-footer"><div class="footer-brand">THE LAST AGE <span>·</span> FIELD ARCHIVE</div><p>Fan-made Minecraft project showcase. Data transcribed from the supplied faction notes and datapack/resource-pack files. Model previews use the supplied resource-pack geometry; scene arrangements are static reference poses, not in-game animation captures.</p><span class="footer-version">ARCHIVE BUILD 01</span></footer>
   </main>
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+  </script>
+  <script src="tabs.js" defer></script>
   <script type="module" src="showcase.js"></script>
 </body>
 </html>

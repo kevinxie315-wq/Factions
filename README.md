@@ -1,47 +1,35 @@
-# Factions & Bosses — Minecraft Showcase
+# Factions & Boss Archive
 
-A static-site showcase built from the supplied faction notes and the Jörmungandr, Factions, and Surtr datapack/resource-pack archives.
+A static GitHub Pages showcase for the Minecraft Factions datapack and the Jörmungandr / Surtr boss projects.
 
-## Preview locally
+## Publish on GitHub Pages
 
-The 3D viewers use ES modules and load local JSON/PNG assets, so serve the folder over HTTP rather than opening `index.html` as a `file://` URL.
+1. Extract this ZIP.
+2. Upload **the contents** of `Minecraft-World-Showcase/` to the root of the repository used by GitHub Pages.
+3. Confirm that `index.html`, `style.css`, `showcase.js`, `tabs.js`, `model-manifest.json`, and the `assets/` folder are all at the same repository level as shown here.
+4. In GitHub, open **Settings → Pages** and choose the branch and root folder used by the site.
+5. Refresh the published site after the deployment finishes. A hard refresh may be needed to clear an older cached `index.html`.
 
-```bash
-cd Minecraft-World-Showcase
-python3 -m http.server 8000
-```
+## Project contents
 
-Then open `http://localhost:8000` in a modern browser with WebGL enabled. The viewer imports Three.js and OrbitControls from jsDelivr, so an internet connection is needed for those two library files. All project models and textures are bundled locally.
+- Three independent tabs: Factions, Jörmungandr, and Surtr.
+- Expanded faction chronicle and faction descriptions.
+- Three tiers of faction armor, full-set effects, and the documented armor crafting patterns.
+- Original faction relic sprites for the Withered Soul, Sun Catalyst, Protector Amulet, and Warden Heart.
+- Drop table without a notes column. Warden Heart is recorded as a guaranteed drop on defeat.
+- Vanilla Wither, Ender Dragon, and Warden sprite panels with their faction-project health changes and behavior escalations.
+- Jörmungandr and Surtr phase profiles, summoning conditions, measurements, and boss model viewers.
+- Surtr face viewer includes the separate jaw geometry; the armor viewer includes the supplied Crown of Muspelheim geometry.
 
-## Publish with GitHub Pages
+## 3D viewer dependencies
 
-1. Upload the contents of this folder to the root of the repository (keep the `assets` folder structure intact).
-2. Commit and push the files to the branch used by GitHub Pages.
-3. In repository Settings → Pages, select that branch and the `/ (root)` directory.
-4. Open the Pages URL after the deployment completes.
+The Jörmungandr and Surtr model previews use Three.js 0.160.0 and OrbitControls from jsDelivr. The local model JSON and texture assets are bundled in `assets/`. The tabs are handled by `tabs.js`, which does not depend on the 3D module, so navigation still works if a browser blocks the 3D library.
 
-## Included sections
+The vanilla boss sprite images are loaded from external image hosts; an Internet connection is required for those images. If one host changes its image URL, replace that image URL in `index.html` with another vanilla Minecraft entity render.
 
-- **Factions:** lore, three faction armor progressions, full-set effects, world boss changes, and the resource-drop chances specified in the faction notes.
-- **Jörmungandr:** all three documented states, summon ritual, phase-by-phase health/length/damage data, reward information, and a rotatable model excerpt beside a standard 1.8-block Steve scale figure.
-- **Surtr:** all three phases, summon requirements, phase-specific health and environmental-damage values, the model with its separate lower jaw, and the Infernal Ragnarök armor / Crown of Muspelheim preview.
+## Notes on source interpretation
 
-## Model notes
-
-- Boss geometry and textures are extracted from the supplied resource packs and bundled under `assets/models` and `assets/textures`.
-- Jörmungandr is too long to fit in a useful single preview, so its viewer presents the head and a representative connected body excerpt. The excerpt switches to the appropriate texture/model family for each state.
-- Surtr's head and jaw are separate source models and are both attached in the face and full-body views. The jaw has not been replaced with an approximation.
-- The viewer poses are static reconstructions from the datapack's model display scales and attachment heights; they are not captured in-game animations.
-- Surtr's Phase II/III clearance height is labelled as an estimate because the source gives the Phase-I 62-block clearance envelope and the later 1.2× model scale, but no separate formal height attribute.
-- The 3D Steve reference is a standard block-proportioned 1.8-block figure.
-- Surtr's animated Phase III texture is shown as a still frame rather than flashing.
-- The custom armor geometry supplied for Surtr is the helmet/crown model. The other armor pieces are described using the set's netherite base and trim details.
-
-## Source versions
-
-- Jörmungandr datapack v20.15; resource pack v20.1
-- Factions datapack v2.4; resource pack v2.0
-- Surtr datapack v3.10; resource pack v2.16
-- Faction lore and tier descriptions from the supplied pasted Markdown notes
-
-Where a source did not define a value (for example, the Warden Heart probability or a formal model height), the page labels it as unspecified or an estimate rather than filling it in.
+- The expanded faction chronicle is additional narrative text built around the faction identities and world premise supplied with the project.
+- Armor recipes follow the supplied faction notes. The Protector Tier I notes call the top-center ingredient “Wither Catalyst”; that name is preserved as written.
+- Phase heights that are derived from the 1.2× Surtr model-scale change remain marked as estimates in the phase table.
+- Fenrir is intentionally not included.

@@ -399,17 +399,6 @@ function setCaption(phase) {
   caption.innerHTML = `<div class="phase-kicker">${data.kicker}</div><h3>${data.title}</h3><p>${data.text}</p><div class="caption-facts"><div><span>HEALTH</span><b>${data.health}</b></div><div><span>MODEL HEIGHT</span><b>${data.height}</b></div><div><span>HEAT PULSE</span><b>${data.pulse}</b></div></div>`;
 }
 
-function initTabs() {
-  document.querySelectorAll('.primary-tab').forEach(button => {
-    button.addEventListener('click', () => {
-      const id = button.dataset.tab;
-      document.querySelectorAll('.primary-tab').forEach(b => b.classList.toggle('active', b === button));
-      document.querySelectorAll('.tab-panel').forEach(panel => panel.classList.toggle('active', panel.id === `tab-${id}`));
-      window.dispatchEvent(new Event('resize'));
-    });
-  });
-}
-
 function initPhaseButtons() {
   document.querySelectorAll('[data-phase-group="jorm"] .phase-btn').forEach(button => {
     button.addEventListener('click', async () => {
@@ -441,7 +430,6 @@ function initPhaseButtons() {
 }
 
 async function init() {
-  initTabs();
   initPhaseButtons();
   try {
     scenes.set('jorm', createViewer('jorm-viewer', [37, 21, 56], [0, 4, -10], { fogFar: 250, maxDistance: 180 }));
